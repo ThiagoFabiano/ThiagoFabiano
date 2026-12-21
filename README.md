@@ -41,8 +41,8 @@ Atualmente focado na construção de aplicações web ponta a ponta, pipelines d
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThiagoFabiano/ThiagoFabiano/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ThiagoFabiano/ThiagoFabiano/output/github-contribution-grid-snake.svg" />
-    <img alt="Animação do gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/ThiagoFabiano/ThiagoFabiano/output/github-contribution-grid-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThiagoFabiano/ThiagoFabiano/output/tetris-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ThiagoFabiano/ThiagoFabiano/output/tetris-contribution-graph.svg" />
+    <img alt="Tetris — gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/ThiagoFabiano/ThiagoFabiano/output/tetris-contribution-graph.svg" width="100%" />
   </picture>
 </p>

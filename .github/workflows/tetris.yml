@@ -1,4 +1,4 @@
-name: Gerar Snake de Contribuições
+name: Gerar Tetris de Contribuições
 
 on:
   schedule:
@@ -8,22 +8,20 @@ on:
     branches:
       - main
 
-permissions:
-  contents: write
-
 jobs:
   generate:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
 
     steps:
-      - name: Gerar SVGs da cobrinha de contribuições
-        uses: Platane/snk/svg-only@v3
+      - name: Gerar SVGs do Tetris de contribuições
+        uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+          games: "tetris"
+          hide_month_labels: "false"
 
       - name: Publicar SVGs na branch output
         uses: crazy-max/ghaction-github-pages@v4
